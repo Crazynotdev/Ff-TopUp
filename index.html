@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RechargeFFGabon | Recharge Rapide & Sécurisée de Diamants Free Fire</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset & Variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #FF6B35;
+            --primary-dark: #E55A2B;
+            --secondary: #2A2D43;
+            --accent: #00C9B7;
+            --light: #F8F9FA;
+            --dark: #212529;
+            --success: #28a745;
+            --warning: #ffc107;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --radius: 12px;
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+            color: var(--dark);
+            line-height: 1.6;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--dark) 100%);
+            color: white;
+            padding: 25px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iNDUiIHN0cm9rZT0iIzAwQzk1NyIgc3Ryb2tlLW9wYWNpdHk9IjAuMSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+');
+            opacity: 0.1;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+
+        .logo-icon {
+            background: var(--primary);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+        }
+
+        .logo-text h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: linear-gradient(to right, #FF6B35, #FFA235);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .tagline {
+            text-align: center;
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 15px;
+        }
+
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .badge {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            backdrop-filter: blur(5px);
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 40px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--secondary);
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            font-size: 1.1rem;
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            margin-bottom: 30px;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .card-icon {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 22px;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            color: var(--secondary);
+        }
+
+        /* Form Elements */
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--secondary);
+            font-size: 1.1rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 16px 20px;
+            border: 2px solid #e1e5eb;
+            border-radius: var(--radius);
+            font-size: 1rem;
+            transition: var(--transition);
+            background: #f8fafc;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: white;
+            box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.15);
+        }
+
+        .select-wrapper {
+            position: relative;
+        }
+
+        .select-wrapper::after {
+            content: '\f078';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #777;
+            pointer-events: none;
+        }
+
+        /* Packs Grid */
+        .packs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .pack-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 25px 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .pack-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .pack-card.selected {
+            border-color: var(--primary);
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.05), rgba(255, 162, 53, 0.05));
+            box-shadow: 0 10px 20px rgba(255, 107, 53, 0.15);
+        }
+
+        .diamond-count {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .diamond-icon {
+            color: var(--accent);
+            font-size: 1.5rem;
+            margin-right: 5px;
+        }
+
+        .pack-price {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--secondary);
+        }
+
+        /* Payment Methods */
+        .payment-methods {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .payment-method {
+            flex: 1;
+            min-width: 200px;
+            background: white;
+            border-radius: var(--radius);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .payment-method:hover {
+            transform: translateY(-3px);
+        }
+
+        .payment-method.selected {
+            border-color: var(--primary);
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.05), rgba(255, 162, 53, 0.05));
+        }
+
+        .payment-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+        }
+
+        .airtel-icon {
+            background: linear-gradient(135deg, #E40521, #FF001A);
+        }
+
+        .momo-icon {
+            background: linear-gradient(135deg, #FFC800, #FF9800);
+        }
+
+        .payment-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--secondary);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 18px 35px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border: none;
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255, 107, 53, 0.4);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            z-index: -1;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .btn:hover::after {
+            opacity: 1;
+        }
+
+        .btn-full {
+            width: 100%;
+            padding: 20px;
+            font-size: 1.2rem;
+        }
+
+        .btn-secondary {
+            background: var(--secondary);
+            box-shadow: 0 5px 15px rgba(42, 45, 67, 0.3);
+        }
+
+        .btn-secondary:hover {
+            box-shadow: 0 10px 20px rgba(42, 45, 67, 0.4);
+        }
+
+        .btn-secondary::after {
+            background: var(--dark);
+        }
+
+        /* Instructions */
+        .instructions {
+            background: linear-gradient(135deg, #fff9f7, #fff0eb);
+            border-left: 5px solid var(--primary);
+            padding: 25px;
+            border-radius: var(--radius);
+            margin: 30px 0;
+            box-shadow: var(--shadow);
+        }
+
+        .instructions-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+            color: var(--secondary);
+        }
+
+        .instructions-list {
+            list-style-type: none;
+        }
+
+        .instructions-list li {
+            margin-bottom: 12px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .instructions-list li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--success);
+        }
+
+        .payment-details {
+            background: white;
+            border-radius: var(--radius);
+            padding: 25px;
+            margin: 25px 0;
+            border: 1px solid #e1e5eb;
+        }
+
+        .payment-detail {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px dashed #e1e5eb;
+        }
+
+        .payment-detail:last-child {
+            border-bottom: none;
+        }
+
+        .detail-label {
+            color: #666;
+            font-weight: 500;
+        }
+
+        .detail-value {
+            font-weight: 700;
+            color: var(--secondary);
+        }
+
+        .highlight {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        /* File Upload */
+        .file-upload {
+            border: 2px dashed #e1e5eb;
+            border-radius: var(--radius);
+            padding: 40px 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            background: #f8fafc;
+        }
+
+        .file-upload:hover {
+            border-color: var(--primary);
+            background: white;
+        }
+
+        .file-upload-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .file-upload-text {
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .file-name {
+            color: var(--primary);
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        /* Countdown */
+        .countdown {
+            background: linear-gradient(135deg, var(--secondary), var(--dark));
+            color: white;
+            border-radius: var(--radius);
+            padding: 25px;
+            text-align: center;
+            margin-top: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        .countdown-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .countdown-timer {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .countdown-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .countdown-value {
+            font-size: 2.5rem;
+            font-weight: 800;
+            line-height: 1;
+        }
+
+        .countdown-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Message */
+        .message {
+            padding: 25px;
+            border-radius: var(--radius);
+            margin: 30px 0;
+            text-align: center;
+            font-weight: 600;
+            display: none;
+        }
+
+        .message-success {
+            background: linear-gradient(135deg, rgba(40, 167, 69, 0.1), rgba(40, 167, 69, 0.05));
+            border-left: 5px solid var(--success);
+            color: var(--success);
+        }
+
+        .message-warning {
+            background: linear-gradient(135deg, rgba(255, 193, 7, 0.1), rgba(255, 193, 7, 0.05));
+            border-left: 5px solid var(--warning);
+            color: var(--warning);
+        }
+
+        /* Trust Indicators */
+        .trust-section {
+            margin: 60px 0;
+        }
+
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .trust-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .trust-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .trust-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .trust-title {
+            font-size: 1.3rem;
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--secondary);
+            color: white;
+            padding: 50px 0 25px;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .footer-logo span {
+            color: var(--primary);
+        }
+
+        .footer-text {
+            max-width: 350px;
+            opacity: 0.8;
+            line-height: 1.7;
+        }
+
+        .footer-links h4 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-links ul {
+            list-style-type: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            opacity: 0.7;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .logo-text h1 {
+                font-size: 2.2rem;
+            }
+            
+            .packs-grid {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+            
+            .payment-method {
+                min-width: 100%;
+            }
+            
+            .countdown-timer {
+                gap: 10px;
+            }
+            
+            .countdown-value {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                padding: 20px;
+            }
+            
+            .btn {
+                padding: 16px 25px;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease forwards;
+        }
+
+        /* Step Indicator */
+        .step-indicator {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            width: 120px;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #e1e5eb;
+            color: #777;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            transition: var(--transition);
+            z-index: 2;
+        }
+
+        .step.active .step-number {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+        }
+
+        .step.completed .step-number {
+            background: var(--success);
+            color: white;
+        }
+
+        .step-title {
+            font-weight: 600;
+            color: #777;
+            transition: var(--transition);
+        }
+
+        .step.active .step-title {
+            color: var(--secondary);
+        }
+
+        .step-line {
+            position: absolute;
+            top: 25px;
+            left: 50%;
+            width: 100%;
+            height: 3px;
+            background: #e1e5eb;
+            z-index: 1;
+        }
+
+        .step:last-child .step-line {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>RechargeFFGabon</h1>
+                </div>
+            </div>
+            <p class="tagline">Rechargez vos diamants Free Fire en 2 minutes, 100% sécurisé</p>
+            
+            <div class="badges">
+                <div class="badge">
+                    <i class="fas fa-shield-alt"></i>
+                    Paiement Sécurisé
+                </div>
+                <div class="badge">
+                    <i class="fas fa-bolt"></i>
+                    Livraison Rapide
+                </div>
+                <div class="badge">
+                    <i class="fas fa-headset"></i>
+                    Support 24/7
+                </div>
+                <div class="badge">
+                    <i class="fas fa-star"></i>
+                    +5000 Clients Satisfaits
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Step Indicator -->
+    <div class="container step-indicator">
+        <div class="step active">
+            <div class="step-number">1</div>
+            <div class="step-title">Choisir Pack</div>
+            <div class="step-line"></div>
+        </div>
+        <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-title">Paiement</div>
+            <div class="step-line"></div>
+        </div>
+        <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-title">Confirmation</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Step 1: Choose Pack -->
+            <section id="step1" class="fade-in">
+                <div class="section-title">
+                    <h2>Choisissez Votre Pack Diamants</h2>
+                    <p class="section-subtitle">Sélectionnez le nombre de diamants que vous souhaitez recharger sur votre compte Free Fire</p>
+                </div>
+                
+                <div class="packs-grid" id="packsGrid">
+                    <div class="pack-card selected" data-pack="100">
+                        <div class="diamond-count">
+                            <i class="fas fa-gem diamond-icon"></i>100
+                        </div>
+                        <div class="pack-price">2.500 FCFA</div>
+                        <div class="pack-bonus">+5 diamants bonus</div>
+                    </div>
+                    
+                    <div class="pack-card" data-pack="500">
+                        <div class="diamond-count">
+                            <i class="fas fa-gem diamond-icon"></i>500
+                        </div>
+                        <div class="pack-price">12.000 FCFA</div>
+                        <div class="pack-bonus">+30 diamants bonus</div>
+                    </div>
+                    
+                    <div class="pack-card" data-pack="1000">
+                        <div class="diamond-count">
+                            <i class="fas fa-gem diamond-icon"></i>1 000
+                        </div>
+                        <div class="pack-price">23.000 FCFA</div>
+                        <div class="pack-bonus">+70 diamants bonus</div>
+                    </div>
+                    
+                    <div class="pack-card" data-pack="2100">
+                        <div class="diamond-count">
+                            <i class="fas fa-gem diamond-icon"></i>2 100
+                        </div>
+                        <div class="pack-price">45.000 FCFA</div>
+                        <div class="pack-bonus">+150 diamants bonus</div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3 class="card-title">Méthode de Paiement</h3>
+                    </div>
+                    
+                    <div class="payment-methods">
+                        <div class="payment-method selected" data-method="Airtel Money">
+                            <div class="payment-icon airtel-icon">
+                                <i class="fas fa-signal"></i>
+                            </div>
+                            <div>
+                                <div class="payment-name">Airtel Money</div>
+                                <div class="payment-info">Transaction instantanée</div>
+                            </div>
+                        </div>
+                        
+                        <div class="payment-method" data-method="Mobile Money">
+                            <div class="payment-icon momo-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                            <div>
+                                <div class="payment-name">Mobile Money</div>
+                                <div class="payment-info">Disponible 24h/24</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-full" id="nextStep1">
+                        Continuer vers le Paiement <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </section>
+            
+            <!-- Step 2: Payment Instructions -->
+            <section id="step2" class="fade-in" style="display: none;">
+                <div class="section-title">
+                    <h2>Instructions de Paiement</h2>
+                    <p class="section-subtitle">Effectuez le paiement via le numéro ci-dessous, puis confirmez</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3 class="card-title">Détails du Paiement</h3>
+                    </div>
+                    
+                    <div class="payment-details">
+                        <div class="payment-detail">
+                            <div class="detail-label">Pack sélectionné</div>
+                            <div class="detail-value" id="selectedPackDisplay">100 diamants</div>
+                        </div>
+                        <div class="payment-detail">
+                            <div class="detail-label">Méthode de paiement</div>
+                            <div class="detail-value" id="selectedMethodDisplay">Airtel Money</div>
+                        </div>
+                        <div class="payment-detail">
+                            <div class="detail-label">Montant à payer</div>
+                            <div class="detail-value" id="amountDisplay">2.500 FCFA</div>
+                        </div>
+                        <div class="payment-detail">
+                            <div class="detail-label">Numéro de paiement</div>
+                            <div class="detail-value highlight" id="paymentNumber">07 77 72 86 5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="instructions">
+                        <div class="instructions-title">
+                            <i class="fas fa-info-circle"></i>
+                            <h4>Comment procéder :</h4>
+                        </div>
+                        <ol class="instructions-list">
+                            <li>Ouvrez l'application <span id="methodApp">Airtel Money</span> sur votre téléphone</li>
+                            <li>Accédez à l'option "Transfert d'argent"</li>
+                            <li>Entrez le numéro <strong id="methodNumber">07 77 72 86 5</strong></li>
+                            <li>Saisissez le montant indiqué ci-dessus</li>
+                            <li>Validez la transaction avec votre code secret</li>
+                            <li>Gardez le reçu de paiement (screenshot)</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button class="btn btn-secondary btn-full" id="goBackStep1">
+                            <i class="fas fa-arrow-left"></i> Modifier la commande
+                        </button>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button class="btn btn-full" id="nextStep2">
+                            J'ai effectué le paiement <i class="fas fa-check-circle"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Step 3: Confirmation -->
+            <section id="step3" class="fade-in" style="display: none;">
+                <div class="section-title">
+                    <h2>Confirmez Votre Paiement</h2>
+                    <p class="section-subtitle">Remplissez ces informations pour finaliser votre commande</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <h3 class="card-title">Informations de Livraison</h3>
+                    </div>
+                    
+                    <form id="confirmationForm">
+                        <div class="form-group">
+                            <label class="form-label">Votre UID Free Fire</label>
+                            <input type="text" class="form-control" id="uid" placeholder="Exemple: 8473957201" required>
+                            <small style="color: #666; display: block; margin-top: 8px;">Vous trouverez votre UID dans les paramètres de votre profil Free Fire</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Numéro de téléphone utilisé pour le paiement</label>
+                            <input type="text" class="form-control" id="phone" placeholder="Exemple: 06 57 30 12 3" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Preuve de paiement (screenshot)</label>
+                            <div class="file-upload" id="fileUploadArea">
+                                <div class="file-upload-icon">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                </div>
+                                <div class="file-upload-text">
+                                    Cliquez pour sélectionner une image ou glissez-déposez
+                                </div>
+                                <div class="file-name" id="fileName">Aucun fichier sélectionné</div>
+                                <input type="file" id="proofFile" accept="image/*" style="display: none;">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-full" id="submitOrder">
+                                <i class="fas fa-paper-plane"></i> Envoyer la commande
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <div class="form-group">
+                        <button class="btn btn-secondary btn-full" id="goBackStep2">
+                            <i class="fas fa-arrow-left"></i> Retour aux instructions
+                        </button>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Success Message -->
+            <div id="successMessage" class="message message-success" style="display: none;">
+                <i class="fas fa-check-circle" style="font-size: 3rem; margin-bottom: 20px;"></i>
+                <h3 style="font-size: 1.8rem; margin-bottom: 15px;">Commande Enregistrée avec Succès !</h3>
+                <p>Votre demande de recharge a été reçue et sera traitée dans les plus brefs délais.</p>
+                <p style="margin-top: 15px; font-weight: normal;">Vous recevrez vos diamants sur votre compte Free Fire dans un délai maximum de <strong>24 heures</strong>.</p>
+            </div>
+            
+            <!-- Countdown -->
+            <div id="countdown" class="countdown" style="display: none;">
+                <div class="countdown-title">
+                    <i class="fas fa-clock"></i> Temps de traitement estimé :
+                </div>
+                <div class="countdown-timer">
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="hours">24</div>
+                        <div class="countdown-label">Heures</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="minutes">00</div>
+                        <div class="countdown-label">Minutes</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="seconds">00</div>
+                        <div class="countdown-label">Secondes</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Trust Indicators -->
+            <section class="trust-section">
+                <div class="section-title">
+                    <h2>Pourquoi Nous Choisir ?</h2>
+                </div>
+                
+                <div class="trust-grid">
+                    <div class="trust-card">
+                        <div class="trust-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="trust-title">100% Sécurisé</h3>
+                        <p>Toutes les transactions sont cryptées et protégées. Aucune information bancaire n'est stockée.</p>
+                    </div>
+                    
+                    <div class="trust-card">
+                        <div class="trust-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="trust-title">Livraison Rapide</h3>
+                        <p>Recevez vos diamants en moins de 30 minutes après confirmation de votre paiement.</p>
+                    </div>
+                    
+                    <div class="trust-card">
+                        <div class="trust-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 class="trust-title">Support 24h/24</h3>
+                        <p>Notre équipe est disponible à tout moment pour répondre à vos questions et résoudre vos problèmes.</p>
+                    </div>
+                    
+                    <div class="trust-card">
+                        <div class="trust-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3 class="trust-title">Garantie Satisfait</h3>
+                        <p>Si vous ne recevez pas vos diamants, nous vous remboursons intégralement votre commande.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Recharge<span>FF</span>Gabon</div>
+                    <p class="footer-text">
+                        Le service de recharge Free Fire le plus rapide et fiable au Gabon. 
+                        Nous simplifions l'achat de diamants pour améliorer votre expérience de jeu.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#">Accueil</a></li>
+                        <li><a href="#">Comment ça marche</a></li>
+                        <li><a href="#">Tarifs</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-phone"></i> +241 06 57 30 12 3</a></li>
+                        <li><a href="#"><i class="fas fa-envelope"></i> support@rechargeffgabon.ga</a></li>
+                        <li><a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+                        <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 RechargeFFGabon. Tous droits réservés. Free Fire est une marque déposée de Garena.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // DOM Elements
+        const step1 = document.getElementById('step1');
+        const step2 = document.getElementById('step2');
+        const step3 = document.getElementById('step3');
+        const nextStep1Btn = document.getElementById('nextStep1');
+        const nextStep2Btn = document.getElementById('nextStep2');
+        const goBackStep1Btn = document.getElementById('goBackStep1');
+        const goBackStep2Btn = document.getElementById('goBackStep2');
+        const confirmationForm = document.getElementById('confirmationForm');
+        const successMessage = document.getElementById('successMessage');
+        const countdownEl = document.getElementById('countdown');
+        const packsGrid = document.getElementById('packsGrid');
+        const paymentMethods = document.querySelectorAll('.payment-method');
+        const fileUploadArea = document.getElementById('fileUploadArea');
+        const proofFile = document.getElementById('proofFile');
+        const fileName = document.getElementById('fileName');
+        const steps = document.querySelectorAll('.step');
+        
+        // Data
+        const packPrices = {
+            '100': '2.500 FCFA',
+            '500': '12.000 FCFA',
+            '1000': '23.000 FCFA',
+            '2100': '45.000 FCFA'
+        };
+        
+        const paymentNumbers = {
+            'Airtel Money': '07 77 72 86 5',
+            'Mobile Money': '06 57 30 12 3'
+        };
+        
+        // State
+        let selectedPack = '100';
+        let selectedMethod = 'Airtel Money';
+        
+        // Initialize
+        updateStepIndicator(1);
+        
+        // Pack Selection
+        packsGrid.addEventListener('click', (e) => {
+            const packCard = e.target.closest('.pack-card');
+            if (!packCard) return;
+            
+            // Remove selected class from all packs
+            document.querySelectorAll('.pack-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            
+            // Add selected class to clicked pack
+            packCard.classList.add('selected');
+            selectedPack = packCard.dataset.pack;
+        });
+        
+        // Payment Method Selection
+        paymentMethods.forEach(method => {
+            method.addEventListener('click', () => {
+                // Remove selected class from all methods
+                paymentMethods.forEach(m => m.classList.remove('selected'));
+                
+                // Add selected class to clicked method
+                method.classList.add('selected');
+                selectedMethod = method.dataset.method;
+            });
+        });
+        
+        // Step 1 -> Step 2
+        nextStep1Btn.addEventListener('click', () => {
+            // Update display values
+            document.getElementById('selectedPackDisplay').textContent = `${selectedPack} diamants`;
+            document.getElementById('selectedMethodDisplay').textContent = selectedMethod;
+            document.getElementById('amountDisplay').textContent = packPrices[selectedPack];
+            document.getElementById('paymentNumber').textContent = paymentNumbers[selectedMethod];
+            document.getElementById('methodApp').textContent = selectedMethod;
+            document.getElementById('methodNumber').textContent = paymentNumbers[selectedMethod];
+            
+            // Switch to step 2
+            step1.style.display = 'none';
+            step2.style.display = 'block';
+            updateStepIndicator(2);
+            
+            // Scroll to top
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // Step 2 -> Step 1 (Back)
+        goBackStep1Btn.addEventListener('click', () => {
+            step2.style.display = 'none';
+            step1.style.display = 'block';
+            updateStepIndicator(1);
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // Step 2 -> Step 3
+        nextStep2Btn.addEventListener('click', () => {
+            step2.style.display = 'none';
+            step3.style.display = 'block';
+            updateStepIndicator(3);
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // Step 3 -> Step 2 (Back)
+        goBackStep2Btn.addEventListener('click', () => {
+            step3.style.display = 'none';
+            step2.style.display = 'block';
+            updateStepIndicator(2);
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // File Upload
+        fileUploadArea.addEventListener('click', () => {
+            proofFile.click();
+        });
+        
+        fileUploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            fileUploadArea.style.borderColor = 'var(--primary)';
+            fileUploadArea.style.background = 'white';
+        });
+        
+        fileUploadArea.addEventListener('dragleave', () => {
+            fileUploadArea.style.borderColor = '#e1e5eb';
+            fileUploadArea.style.background = '#f8fafc';
+        });
+        
+        fileUploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            fileUploadArea.style.borderColor = '#e1e5eb';
+            fileUploadArea.style.background = '#f8fafc';
+            
+            if (e.dataTransfer.files.length) {
+                proofFile.files = e.dataTransfer.files;
+                updateFileName();
+            }
+        });
+        
+        proofFile.addEventListener('change', updateFileName);
+        
+        function updateFileName() {
+            if (proofFile.files.length > 0) {
+                fileName.textContent = proofFile.files[0].name;
+                fileUploadArea.style.borderColor = 'var(--success)';
+            } else {
+                fileName.textContent = 'Aucun fichier sélectionné';
+            }
+        }
+        
+        // Form Submission
+        confirmationForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form values
+            const uid = document.getElementById('uid').value;
+            const phone = document.getElementById('phone').value;
+            
+            // Basic validation
+            if (!uid || !phone) {
+                alert('Veuillez remplir tous les champs obligatoires');
+                return;
+            }
+            
+            if (proofFile.files.length === 0) {
+                alert('Veuillez joindre une preuve de paiement');
+                return;
+            }
+            
+            // In a real app, you would send this data to your server here
+            // For this demo, we'll simulate a successful submission
+            
+            // Hide step 3 and show success message
+            step3.style.display = 'none';
+            successMessage.style.display = 'block';
+            countdownEl.style.display = 'block';
+            
+            // Update step indicator to show completion
+            updateStepIndicator(4);
+            
+            // Start countdown
+            startCountdown(24 * 60 * 60); // 24 hours in seconds
+            
+            // Scroll to top
+            window.scrollTo({top: 0, behavior: 'smooth'});
+            
+            // Reset form after a delay
+            setTimeout(() => {
+                confirmationForm.reset();
+                fileName.textContent = 'Aucun fichier sélectionné';
+            }, 3000);
+        });
+        
+        // Step Indicator Update
+        function updateStepIndicator(stepNumber) {
+            steps.forEach((step, index) => {
+                step.classList.remove('active', 'completed');
+                
+                if (index + 1 < stepNumber) {
+                    step.classList.add('completed');
+                } else if (index + 1 === stepNumber) {
+                    step.classList.add('active');
+                }
+            });
+        }
+        
+        // Countdown Timer
+        function startCountdown(totalSeconds) {
+            const hoursEl = document.getElementById('hours');
+            const minutesEl = document.getElementById('minutes');
+            const secondsEl = document.getElementById('seconds');
+            
+            function updateCountdown() {
+                const hours = Math.floor(totalSeconds / 3600);
+                const minutes = Math.floor((totalSeconds % 3600) / 60);
+                const seconds = totalSeconds % 60;
+                
+                hoursEl.textContent = hours.toString().padStart(2, '0');
+                minutesEl.textContent = minutes.toString().padStart(2, '0');
+                secondsEl.textContent = seconds.toString().padStart(2, '0');
+                
+                if (totalSeconds > 0) {
+                    totalSeconds--;
+                    setTimeout(updateCountdown, 1000);
+                } else {
+                    // Countdown finished
+                    hoursEl.textContent = '00';
+                    minutesEl.textContent = '00';
+                    secondsEl.textContent = '00';
+                    
+                    // Update message
+                    successMessage.innerHTML = `
+                        <i class="fas fa-gift" style="font-size: 3rem; margin-bottom: 20px;"></i>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 15px;">Diamants Livrés !</h3>
+                        <p>Vos diamants ont été crédités sur votre compte Free Fire.</p>
+                        <p style="margin-top: 15px; font-weight: normal;">Merci pour votre confiance. À bientôt pour votre prochaine recharge !</p>
+                    `;
+                }
+            }
+            
+            updateCountdown();
+        }
+        
+        // Add some animation on scroll
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe all trust cards
+            document.querySelectorAll('.trust-card').forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
